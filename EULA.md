@@ -1,6 +1,6 @@
 # Sheeper End User License Agreement
 
-Version 1
+Version 2
 Effective 30 December 2026
 
 This End User License Agreement (the "EULA") is an agreement between you and SHEEPI.NET, the company that owns Sheeper, represented by BananaSheepy ("SHEEPI.NET", "we", "us"). It covers the Sheeper game, launcher and server program, their updates, and Sheeper accounts (together, "Sheeper").
@@ -16,8 +16,8 @@ If you are not old enough to make an agreement like this where you live, a paren
 Sheeper is free to download and play. As long as you follow this EULA, we give you a personal, limited, non-exclusive, non-transferable permission that we can end as described below. You may:
 
 - install and use Sheeper on devices you own or are allowed to use;
-- run Sheeper servers, for yourself and for others;
-- make worlds, skins, books, texture packs and mods using the folders and features that Sheeper provides for them;
+- run as many Sheeper servers as you like, for yourself and for others;
+- make worlds, skins, books, texture packs, mods and plugins using the folders and features that Sheeper provides for them;
 - make and share videos, streams and pictures of Sheeper, and earn money from them, as long as you do not suggest that we made or approved them.
 
 Every right that this EULA does not give you stays with us.
@@ -32,7 +32,7 @@ Sheeper's programs and source code are confidential and belong to SHEEPI.NET. Yo
 - use Sheeper's code, art, sounds or name in another product;
 - remove or get around signatures, checks, limits or notices in Sheeper.
 
-Using the official mods and packs folders, choosing a skin, or changing settings and your own worlds is not editing Sheeper.
+Writing or using mods and plugins in the folders meant for them, using texture packs, choosing a skin, or changing settings and your own worlds is not editing Sheeper.
 
 Breaking this section ends your permission to use Sheeper at once, without notice. The only exceptions are things that the law where you live allows you to do and that an agreement cannot forbid.
 
@@ -75,11 +75,11 @@ Worlds, skins, books and other things you make stay yours. You give us only the 
 
 ## 9. Mods, packs, music discs and links
 
-Only use and share things you have the right to use. We do not make or check mods, packs, skins, songs, videos or links from other people, and are not responsible for them. Other tools, websites and services have their own terms, and you must follow them.
+Only use and share things you have the right to use. We do not make or check mods, plugins, packs, skins, songs, videos or links from other people, and are not responsible for them. Other tools, websites and services have their own terms, and you must follow them.
 
 ## 10. Servers
 
-Servers are run by the people who host them, not by us. They set their own rules, can see your IP address, and are responsible for what happens there. If you run a server, you are responsible for it and must follow the law, including the law on players' personal data. You may ask money for a place on your server, but you may not sell Sheeper itself.
+You need a Sheeper account in good standing to join a Sheeper server or a shared world, or to share your own world. Playing alone needs none. Servers are run by the people who host them, not by us. They set their own rules, can see your IP address, and are responsible for what happens there. If you run a server, you are responsible for it and must follow the law, including the law on players' personal data. You may ask money for a place on your server, but you may not sell Sheeper itself.
 
 ## 11. Not a Minecraft product
 
