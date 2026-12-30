@@ -9,8 +9,8 @@ Windows may say it does not know the program, because it is a small game. Press 
 
 To keep a world open for friends, use the launcher's Server page.
 
-## EULA
+## Rules and privacy
 
-By installing or playing Sheeper you agree to the [Sheeper EULA](EULA.md).
+By installing or playing Sheeper you agree to the [EULA](EULA.md). The [Terms of Service](TERMS.md) cover accounts, the Discord bot and downloads. The [Privacy Policy](PRIVACY.md) says what happens with your data.
 
 Questions go to help@sheepi.net. Please put the word "Sheeper" in the subject, since the address belongs to the whole company.
