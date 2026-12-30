@@ -1,6 +1,6 @@
 # Sheeper Terms of Service
 
-Version 1
+Version 2
 Effective 30 December 2026
 
 These terms are between you and SHEEPI.NET, the company that owns Sheeper, represented by BananaSheepy ("SHEEPI.NET", "we", "us"). They cover the services around the game: Sheeper accounts, the Sheeper bot on Discord, and our downloads and updates (together, the "Services").
@@ -15,7 +15,7 @@ If you are not old enough to make an agreement like this where you live, a paren
 
 ## 2. Your account
 
-You do not need an account to play. An account keeps one player name for you.
+You do not need an account to play alone. You need one to join Sheeper servers and shared worlds, or to share a world. An account keeps one player name for you.
 
 - Each Discord account can have one Sheeper name.
 - The bot gives you a code for your name. It works together with the key on your computer. Keep that key to yourself, and never share the file sheeper-key.txt.
@@ -61,7 +61,7 @@ The 7 days do not apply if you break section 3 of the EULA, which forbids decomp
 
 ## 9. Changes to the Services
 
-We may change or stop the Services or a part of them. If we stop accounts for good, we will say so on our page beforehand where we reasonably can. You can still play without an account.
+We may change or stop the Services or a part of them. If we stop accounts for good, we will say so on our page beforehand where we reasonably can. You can still play alone without an account.
 
 ## 10. No warranty, and liability
 
