@@ -8,3 +8,9 @@ A blocky survival and building game for Windows 10 and 11, by BanaSheepy.
 Windows may say it does not know the program, because it is a small game. Press "More info", then "Run anyway".
 
 To keep a world open for friends, use the launcher's Server page.
+
+## EULA
+
+By installing or playing Sheeper you agree to the [Sheeper EULA](EULA.md).
+
+Questions go to help@sheepi.net. Please put the word "Sheeper" in the subject, since the address belongs to the whole company.
