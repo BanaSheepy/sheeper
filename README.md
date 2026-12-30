@@ -7,7 +7,9 @@ A blocky survival and building game for Windows 10 and 11, by BanaSheepy.
 
 Windows may say it does not know the program, because it is a small game. Press "More info", then "Run anyway".
 
-To keep a world open for friends, use the launcher's Server page.
+To keep a world open for friends, use the launcher's Servers page. You can make as many as you like, with mods and plugins written in Lua.
+
+You can play alone without an account. To join Sheeper servers, get a free account with the launcher's Account page.
 
 ## Rules and privacy
 
